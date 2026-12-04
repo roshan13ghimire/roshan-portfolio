@@ -51,12 +51,21 @@ const education = [
 
 const certifications = [
   {
-    title: "Relational Databases",
-    issuer: "freeCodeCamp",
-    category: "Database Development",
-    icon: FiDatabase,
+    title: "Microsoft Applied Skills: Deploy cloud-native apps using Azure Container Apps",
+    issuer: "Microsoft",
+    category: "Cloud Computing & DevOps",
+    icon: FiAward,
     description:
-      "Relational databases, PostgreSQL, SQL, Bash scripting, and Git.",
+      "Deploying and configuring containerized applications using Azure Container Apps and cloud-native deployment workflows.",
+    link: "https://learn.microsoft.com/en-us/users/roshanghimire-7933/credentials/applied-skill/deploy-cloud-native-apps-using-azure-container-apps",
+  },
+  {
+    title: "Claude Code in Action",
+    issuer: "Anthropic / Claude Academy",
+    category: "AI-Assisted Development",
+    icon: FiTerminal,
+    description:
+      "AI-assisted software development, codebase exploration, debugging, and development workflows using Claude Code.",
     link: "",
   },
   {
@@ -65,7 +74,16 @@ const certifications = [
     category: "Containerization",
     icon: SiDocker,
     description:
-      "Docker containers, images, and containerized application workflows.",
+      "Docker containers, images, containerized applications, and consistent development environments.",
+    link: "",
+  },
+  {
+    title: "Relational Databases",
+    issuer: "freeCodeCamp",
+    category: "Database Development",
+    icon: FiDatabase,
+    description:
+      "Relational database design, PostgreSQL, SQL, Bash scripting, and Git.",
     link: "",
   },
   {
@@ -74,7 +92,7 @@ const certifications = [
     category: "Programming",
     icon: FiCode,
     description:
-      "Python programming fundamentals and core language concepts.",
+      "Python programming fundamentals, data types, functions, and core language concepts.",
     link: "",
   },
   {
@@ -83,7 +101,7 @@ const certifications = [
     category: "Problem Solving",
     icon: FiTerminal,
     description:
-      "Fundamental algorithms, data structures, and computational problem solving.",
+      "Fundamental algorithms, data structures, and computational problem-solving techniques.",
     link: "",
   },
 ];
@@ -329,10 +347,10 @@ export default function Education() {
           </h3>
 
           <p className="mt-4 max-w-xl text-[15px] leading-7 text-[#666D63]">
-            Credentials earned through practical learning
-            in programming, relational databases,
-            containerization, and problem solving.
-          </p>
+  Professional credentials earned through practical learning
+  in cloud computing, software development, relational databases,
+  containerization, and AI-assisted development.
+</p>
 
           <div className="mt-8 grid gap-5 sm:grid-cols-2">
             {certifications.map((certification) => (
